@@ -65,9 +65,6 @@
 #define psi_sxy_x(z,x) psi_sxy_x[(x)*(NZ-2*FDOH)+(z)]
 #define psi_syz_z(z,x) psi_syz_z[(x)*(2*NAB)+(z)]
 
-#define psi_vyx(z,x) psi_vyx[(x)*(NZ-2*FDOH)+(z)]
-#define psi_vyz(z,x) psi_vyz[(x)*(2*NAB)+(z)]
-
 #if LOCAL_OFF==0
 
 #define lvar(z,x)  lvar[(x)*lsizez+(z)]

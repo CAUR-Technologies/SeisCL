@@ -1,0 +1,13 @@
+{
+  "phase": 3,
+  "freesurf": 0,
+  "src_type": 1,
+  "is_finite": true,
+  "max_abs_amp": 0.00027016192325390875,
+  "t_first_nonzero": 0.133,
+  "t_blowup": null,
+  "n_nan_samples": 0,
+  "n_total_samples": 7500,
+  "NT": 1500,
+  "dt": 0.0005
+}
