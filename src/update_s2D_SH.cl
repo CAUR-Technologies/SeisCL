@@ -338,7 +338,7 @@ FUNDEF void update_s(int offcomm, int nt,
             leta[l]=eta[l];
         }
         
-        f=lm*(1.0+ (float)LVE*ltausipjp);
+        f=lmu*(1.0+ (float)LVE*ltaus);
         d=lmu*ltaus;
         
 #endif

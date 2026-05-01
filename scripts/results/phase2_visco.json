@@ -1,0 +1,12 @@
+{
+  "phase": 2,
+  "L": 3,
+  "is_finite": true,
+  "max_abs_amp": 0.0002569015487097204,
+  "t_first_nonzero": 0.1295,
+  "t_blowup": null,
+  "n_nan_samples": 0,
+  "n_total_samples": 7500,
+  "NT": 1500,
+  "dt": 0.0005
+}
