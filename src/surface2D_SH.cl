@@ -21,10 +21,14 @@
 
 #define syz(z,x) syz[(x)*(NZ)+(z)]
 
-__kernel void surface(        __global float *syz)
+FUNDEF void freesurface(GLOBARG float *syz)
 {
     /*Indice definition */
+    #ifdef __OPENCL_VERSION__
     int gidx = get_global_id(0) + FDOH;
+    #else
+    int gidx = blockIdx.x*blockDim.x + threadIdx.x + FDOH;
+    #endif
     int gidz=FDOH;
     
     /* Global work size is padded to be a multiple of local work size. The padding elements must not be updated */
